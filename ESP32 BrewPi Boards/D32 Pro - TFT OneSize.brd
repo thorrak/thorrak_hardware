@@ -26367,14 +26367,14 @@ Please ensure your boards meet these minimum design rule requirements.</descript
 <attribute name="OC_FARNELL" value="unknown" x="8.26" y="3.155" size="1.778" layer="27" display="off"/>
 <attribute name="OC_NEWARK" value="16R6101" x="8.26" y="3.155" size="1.778" layer="27" display="off"/>
 </element>
-<element name="R1" library="Donnie" package="SMD-1206" value="2k2Ω" x="28.59961875" y="23.901359375" smashed="yes" rot="R270">
+<element name="R1" library="Donnie" package="SMD-1206" value="4.7k" x="28.59961875" y="23.901359375" smashed="yes" rot="R270">
 <attribute name="NAME" x="27.49961875" y="23.901359375" size="0.8128" layer="25" font="vector" ratio="10" align="center-right"/>
 </element>
 <element name="U$2" library="holes" package="3,0" value="" x="5.72" y="39.35" smashed="yes"/>
 <element name="U$4" library="holes" package="3,0" value="" x="31.12" y="3.79" smashed="yes"/>
 <element name="U$3" library="Donnie" package="D32_PRO_NO-BATT" value="WEMOS-D32D32_PRO_NO-BATT" x="31.12" y="34.8" smashed="yes"/>
 <element name="U$1" library="holes" package="3,0" value="" x="31.12" y="44.43" smashed="yes"/>
-<element name="R2" library="SparkFun-Resistors" library_urn="urn:adsk.eagle:library:532" package="AXIAL-0.3" package3d_urn="urn:adsk.eagle:package:39658/1" value="2k2Ω" x="32.200521875" y="23.901359375" smashed="yes" rot="R270">
+<element name="R2" library="SparkFun-Resistors" library_urn="urn:adsk.eagle:library:532" package="AXIAL-0.3" package3d_urn="urn:adsk.eagle:package:39658/1" value="4.7k" x="32.200521875" y="23.901359375" smashed="yes" rot="R270">
 <attribute name="NAME" x="31.374521875" y="23.899359375" size="0.8128" layer="25" font="vector" ratio="10" rot="R180" align="center-left"/>
 <attribute name="PROD_ID" value="RES-08380" x="32.200521875" y="23.901359375" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="VALUE" value="1k" x="32.200521875" y="23.901359375" size="1.778" layer="27" rot="R270" display="off"/>

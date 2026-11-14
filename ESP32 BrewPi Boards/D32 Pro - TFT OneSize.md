@@ -42,11 +42,11 @@ Bill of Materials
 | Part                                                                                                                           | Qty | Build Cost | Order Qty | Order Cost* |
 |--------------------------------------------------------------------------------------------------------------------------------|-----|------------|-----------|-------------|
 | [PCB](https://oshpark.com/shared_projects/iRLM23Fa)                                                                            | 1   | $8.70      | 3         | $26.10      |
-| [10k 0805 Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262)              | 4   | $0.40      | 4         | $0.40       |
-| [4.7k 0805 Resistor](https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGCQ0805J4K7/8576740)         | 1   | $0.10      | 1         | $0.10       |
-| [0.1uF (100nF) 0805 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KACNNNC/3886757)   | 2   | $0.20      | 2         | $0.20       |
-| [1.0uF 0805 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724)           | 2   | $0.20      | 2         | $0.20       |
-| [BSS138 MOSFET](https://www.digikey.com/en/products/detail/onsemi/BSS138/244210)                                               | 2   | $0.70      | 2         | $0.70       |
+| [10k 1206 Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNCP1206FTD10K0/2240370)              | 4   | $0.40      | 4         | $0.40       |
+| [4.7k 1206 Resistor](https://www.digikey.com/en/products/detail/bourns-inc/CR1206-FX-4701ELF/2563072)                          | 1   | $0.11      | 1         | $0.11       |
+| [0.1uF (100nF) 1206 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL31B104KBCNNNC/3886675)   | 2   | $0.28      | 2         | $0.28       |
+| [1.0uF 1206 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL31B105KAHNNNE/3886755)           | 2   | $0.30      | 2         | $0.30       |
+| [BSS123 MOSFET](https://www.digikey.com/en/products/detail/onsemi/BSS123LT1G/918375)                                           | 2   | $0.64      | 2         | $0.64       |
 | [RJ45 Modular Jack w/no shield](https://www.digikey.com/en/products/detail/stewart-connector/SS-90000-001/14548964)            | 1   | $0.74      | 1         | $0.74       |
 | [2-terminal Screw Clamp](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/691137710002/6644051)                | 1   | $0.39      | 1         | $0.39       |
 | [4-Pin Male Pin Header](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PRPC040SAAN-RC/2775214)         | 2   | $0.22*     | 40*       | $0.66*      |
@@ -56,11 +56,14 @@ Bill of Materials
 | [10-Pin (2x5) Box Header](https://www.digikey.com/en/products/detail/amphenol-cs-commercial-products/G821EU210AGM00Y/13683147) | 1   | $0.75      | 1         | $0.75       |
 | [2.54mm Jumper](https://www.digikey.com/en/products/detail/sullins-connector-solutions/STC02SYAN/76372)                        | 1   | $0.10*     | 1         | $0.10*      |
 
-* Total Build Cost (Individual): $x.xx
-* Total Build Cost (Min Order): $x.xx
+* Total Build Cost (Individual): $14.59
+* Total Build Cost (Min Order): $32.43
 * Order cost is the cost to order the linked item, in its minimum quantity, excluding shipping/tax/tariffs.
 
-- Male pin headers typically come in strips of 40 - one strip of which is more than enough for the 9 pins required for this project
+- The SMD parts above use 1206 pads. The board also has through-hole alternates wired in parallel (R2 for R1, and
+  C3/C4/C7/C8 for C1/C2/C5/C6) - populate either the SMD or the through-hole part in each position, not both. See the
+  [ESP32 board README](README.md) for the through-hole part list.
+- Male pin headers typically come in strips of 40 - one strip of which is more than enough for the 13 pins required for this project
 - The 2.54mm Jumper generally comes attached to the 5v 2-channel relay board included in the list of Common Components
 - In addition to the parts list above a complete build requires a set of [Common Components](../ESP8266%20BrewPi%20Boards/Common%20Components.md) and the appropriate [Sensor Board](../BrewPi%20Sensor%20Boards/README.md)
 
@@ -74,11 +77,11 @@ which the DS18b20 temperature sensors will need to be connected.
 
 The relay is intended to be connected to this board with two sets of dupont connectors: The first set (4 connectors) 
 connect from the "RELAY" header to the 4-pin input-header on the relay. The second set (2 connectors) connects from the 
-"PWR" header on the PCB. The +5v pin connects to the "JD-VCC" pin on the relay, and the GND pin connects to the GND pin 
+"POWER" header on the PCB. The +5v pin connects to the "JD-VCC" pin on the relay, and the GND pin connects to the GND pin 
 next to the "JD-VCC" pin. **NOTE** - Save the jumper that previously connected the "VCC" and "JC-VCC" pins on the relay 
 board (see below).
 
-This board allows for selectable voltage to the DS18b20 temperature sensors via the "ONEWIRE_VSEL" header. In order for 
+This board allows for selectable voltage to the DS18b20 temperature sensors via the "OW_VSEL" header. In order for 
 the temperature sensors to work, you will need to power them. Use the jumper you removed from the relay board to connect
 the "OW" pin to either 5V or 3v3. Generally 5v is the best choice but there are some sensors that require 3v3 to work. 
 The recommendation is to start with 5v and switch to 3v3 if your sensors do not work with 5v.
@@ -96,5 +99,10 @@ Changelog
 v0.1 - 2022-04-15
 
 - Initial board design
+
+Documentation update - 2026-11-14
+
+- Corrected the Bill of Materials to match the design: SMD passives are 1206 (not 0805) and Q1/Q2 are BSS123 (not BSS138)
+- Updated the schematic/board value of R1 (and its through-hole alternate R2) from 2.2k to 4.7k to match the assembled boards
 
 

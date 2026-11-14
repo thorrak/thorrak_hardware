@@ -117,11 +117,11 @@ option - this screen will not work if you use the TH component set.
 
 | SMD Parts                                                                                                                     | Qty |
 |-------------------------------------------------------------------------------------------------------------------------------|-----|
-| [10k 0805 Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262)             | 4   |
-| [4.7k 0805 Resistor](https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGCQ0805J4K7/8576740)        | 1   |
-| [0.1uF (100nF) 0805 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KACNNNC/3886757)  | 2   |
-| [1.0uF 0805 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724)          | 2   |
-| [BSS138 MOSFET](https://www.digikey.com/en/products/detail/onsemi/BSS138/244210)                                              | 2   |
+| [10k 1206 Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNCP1206FTD10K0/2240370)             | 4   |
+| [4.7k 1206 Resistor](https://www.digikey.com/en/products/detail/bourns-inc/CR1206-FX-4701ELF/2563072)                         | 1   |
+| [0.1uF (100nF) 1206 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL31B104KBCNNNC/3886675)  | 2   |
+| [1.0uF 1206 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL31B105KAHNNNE/3886755)          | 2   |
+| [BSS123 MOSFET](https://www.digikey.com/en/products/detail/onsemi/BSS123LT1G/918375)                                          | 2   |
 
 
 This is the optional, alternative TH part set. You **DO NOT** need these parts if you ordered either the SMD parts above, or the partially-assembled PCB:

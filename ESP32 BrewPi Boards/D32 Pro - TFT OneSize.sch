@@ -2171,9 +2171,9 @@ www.irf.com&lt;p&gt;
 <parts>
 <part name="X" library="con-wago-500" deviceset="W237-102" device="" value="5V_IN"/>
 <part name="J1" library="con-tycoelectronics" deviceset="RJ45" device="" technology="-8X"/>
-<part name="R1" library="Donnie" deviceset="RES_SMD" device="1206" value="2k2Ω"/>
+<part name="R1" library="Donnie" deviceset="RES_SMD" device="1206" value="4.7k"/>
 <part name="U$3" library="Donnie" deviceset="WEMOS-D32" device="D32_PRO_NO-BATT" value="WEMOS-D32D32_PRO_NO-BATT"/>
-<part name="R2" library="SparkFun-Resistors" library_urn="urn:adsk.eagle:library:532" deviceset="1KOHM" device="-HORIZ-1/4W-5%" package3d_urn="urn:adsk.eagle:package:39658/1" value="2k2Ω"/>
+<part name="R2" library="SparkFun-Resistors" library_urn="urn:adsk.eagle:library:532" deviceset="1KOHM" device="-HORIZ-1/4W-5%" package3d_urn="urn:adsk.eagle:package:39658/1" value="4.7k"/>
 <part name="RELAY" library="Donnie" deviceset="HDR-4" device="" value=" "/>
 <part name="C1" library="Donnie" deviceset="CAP_SMD" device="1206" value="1.0μF"/>
 <part name="C2" library="Donnie" deviceset="CAP_SMD" device="1206" value="0.1μF"/>
