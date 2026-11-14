@@ -21,7 +21,7 @@ This build is designed to incorporate all of the hardware required for a full Br
 - **C1, C3** - 1uF 0805 Capacitor
 - **C2, C4** - 0.1uF 0805 Capacitor
 - **COOL, COOL_OUT, HEAT, HEAT_OUT, PWR** - 0603 LED
-- **COOL_RELAY, HEAT_RELAY** - Songle 05VDC-SL-C Relay
+- **COOL_RELAY, HEAT_RELAY** - Songle SRD-05VDC-SL-C Relay
 - **D3, D4** - 1A 1kV SMA DO-214AC Diode
 - **OW1, OW2, OW3** - SOIC-8 DS18b20 Temperature Sensor
 - **OW_TOG** - 2-pin SPST DIP Switch
@@ -34,7 +34,7 @@ This build is designed to incorporate all of the hardware required for a full Br
 - **R11, R12, R13, R14** - 10k 0805 Resistor
 - **SV1** - 4 Position Male 2.54mm Pin Header
 - **Controller Pins** - 2x 8 Position Female 2.54mm Pin Headers
-- **U1, U2** - SOIC-12 Optoisolator
+- **U1, U2** - SOP-4 Optoisolator (PC817-type, e.g. BPC-817S / EL817S)
 - **X4** - RJ-45 Jack
 
 
