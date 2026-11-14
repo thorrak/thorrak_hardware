@@ -21,3 +21,19 @@ The TiltBridge project provides a Bluetooth-to-WiFi bridge for Tilt Hydrometers
 - [Hardware/Container Designs](TiltBridge.md)
 - [Project on GitHub](https://github.com/thorrak/tiltbridge/)
 
+
+
+## Fuscus
+
+Legacy breakout boards for the Fuscus project, which runs the BrewPi controller logic directly on a Raspberry Pi.
+
+- [Hardware Designs](Fuscus%20Boards/README.md)
+
+
+
+## Other Useful PCBs
+
+A collection of PCBs that don't neatly fit into one of the other projects, including BrewPi-ESP benchtop test boards and RJ-11/RJ-45 jack breakouts.
+
+- [Hardware Designs](Other%20Useful%20PCBs/README.md)
+
