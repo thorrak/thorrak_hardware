@@ -11,7 +11,7 @@ Temperature sensors are intended to be soldered directly to the board, and the d
 
 ## Design
 
-- 2 Layer Board - 1.8241 sq in (1.2370in x 1.4746in) / 1176.84 sq/mm (31.42mm x 37.45mm)
+- 2 Layer Board - 1.24 x 1.55 in (31.4 x 39.4 mm)
 
 | Top View          | Bottom View          |
 | ----------------- |:--------------------:|
@@ -33,7 +33,7 @@ Bill of Materials
 * Order cost is the cost to order the linked item, in its minimum quantity, excluding shipping.
 
 - Total Build Cost (Individual): $2.15
-- Total Build Cost (Min Order): $12.49 (Builds 4)
+- Total Build Cost (Min Order): $12.49 (Builds 3)
 
 
 
@@ -47,3 +47,9 @@ The use of the door sensor is optional. If the door sensor is used, only the scr
 This board is designed to be used inside an optional case. A case design is available on [Thingiverse](https://www.thingiverse.com/thing:2954861).
 
 
+## Design Files
+
+The raw Eagle design files are available within this repo.
+
+* Board - [RJ-11 v1.1.brd](RJ-11%20v1.1.brd)
+* Schematic - [RJ-11 v1.1.sch](RJ-11%20v1.1.sch)
