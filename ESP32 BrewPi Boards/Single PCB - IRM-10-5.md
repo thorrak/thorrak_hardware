@@ -10,8 +10,10 @@ TFT.
 This board does not have terminals for directly connecting temperature sensors - it is intended to have an RJ-45 jack
 soldered on, and then be connected to a separate RJ-45 sensor board via an ethernet cable.
 
-**NOTE** - The choice of this board (vs. the [PSK-10D-5](Single%20PCB%20-%20PSK-10D-5.md) design) comes down to which power supply
-you can source. The power supply is included with purchases from [Tindie](https://www.tindie.com/products/36856/), and thus you can be agnostic as to the design if you purchase from there.
+**NOTE** - This is the actively maintained "All-in-One" design. It uses the Mean Well IRM-10-5 power supply, which is
+widely available. The earlier [PSK-10D-5](Single%20PCB%20-%20PSK-10D-5.md) design used a CUI power supply that has since
+been discontinued and is no longer maintained. This IRM-10-5 version is the one included with purchases from
+[Tindie](https://www.tindie.com/products/36856/).
 
 
 ## Order Links
@@ -51,12 +53,12 @@ you can source. The power supply is included with purchases from [Tindie](https:
 |--------------------------------------------------------------------------------------------------------------------------------|-----|------------|-----------|-------------|
 | [PCB](https://oshpark.com/shared_projects/B6Dk3a2B)                                                                            | 1   | $19.05     | 3         | $57.15      |
 | [IRM-10-5 Power Supply](https://www.digikey.com/en/products/detail/mean-well-usa-inc/IRM-10-5/7704657)                         | 1   | $7.20      | 1         | $7.20       |
-| [0.1uF (100nF) 0805 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KACNNNC/3886757)   | 2   | $0.16      | 2         | $0.16       |
-| [1.0uF 0805 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724)           | 2   | $0.16      | 2         | $0.16       |
+| [0.1uF (100nF) 0805 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KACNNNC/3886757)   | 3   | $0.24      | 3         | $0.24       |
+| [1.0uF 0805 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724)           | 3   | $0.24      | 3         | $0.24       |
 | [220uF Aluminum Capacitor](https://www.digikey.com/en/products/detail/kemet/A750EK227M1CAAE016/6196322)                        | 1   | $0.58      | 1         | $0.58       |
 | [Red 0603 LED](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/150060SS75000/4489903)                         | 3   | $0.42      | 3         | $0.42       |
 | [16-Pin Female Pin Header](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPTC161LFBN-RC/810154)       | 2   | $1.80      | 2         | $1.80       |
-| [3-Pin Male Pin Header](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PRPC040SAAN-RC/2775214)         | 3   | $0.66*     | 40*       | $0.66*      |
+| [3-Pin Male Pin Header](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PRPC040SAAN-RC/2775214)         | 1   | $0.66*     | 40*       | $0.66*      |
 | [2.54mm Jumper](https://www.digikey.com/en/products/detail/sullins-connector-solutions/STC02SYAN/76372)                        | 1   | $0.10      | 1         | $0.10       |
 | [10-Pin (2x5) Box Header](https://www.digikey.com/en/products/detail/amphenol-cs-commercial-products/G821EU210AGM00Y/13683147) | 1   | $0.83      | 1         | $0.83       |
 | [2A Board Mount Fuse](https://www.digikey.com/en/products/detail/eaton-electronics-division/SS-5H-2A-APH/3719658)              | 1   | $0.74      | 1         | $0.74       |
@@ -74,11 +76,11 @@ you can source. The power supply is included with purchases from [Tindie](https:
 | [1kV 1A DO-214AC Diode](https://www.digikey.com/en/products/detail/smc-diode-solutions/S1M/6022596)                            | 2   | $0.26      | 2         | $0.26       |
 
 
-* **Total Build Cost (Individual):** $37.04
-* **Total Build Cost (Min Order):** $76.49
+* **Total Build Cost (Individual):** $37.20
+* **Total Build Cost (Min Order):** $76.65
 * Order cost is the cost to order the linked item, in its minimum quantity, excluding shipping/tax/tariffs.
 
-- Male pin headers typically come in strips of 40 - one strip of which is more than enough for the 9 pins required for this project
+- Male pin headers typically come in strips of 40 - one strip of which is more than enough for the 3 pins required for this project
 - In addition to the parts list above a complete build requires a subset of the [Common Components](../ESP8266%20BrewPi%20Boards/Common%20Components.md) (see below) and the appropriate [Sensor Board](../BrewPi%20Sensor%20Boards/README.md)
 
 
@@ -106,7 +108,7 @@ Build Notes
 This board is intended to be used with an additional ["sensor breakout PCB"](../BrewPi%20Sensor%20Boards/README.md) to
 which the DS18b20 temperature sensors will need to be connected.
 
-This board allows for selectable voltage to the DS18b20 temperature sensors via the "ONEWIRE_VSEL" header. In order for
+This board allows for selectable voltage to the DS18b20 temperature sensors via the "OW_VSEL" header. In order for
 the temperature sensors to work, you will need to power them. Use the jumper to connect
 the "OW" pin to either 5V or 3v3. Generally 5v is the best choice but there are some sensors that require 3v3 to work.
 The recommendation is to start with 5v and switch to 3v3 if your sensors do not work with 5v.
