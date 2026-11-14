@@ -38,7 +38,7 @@ Bill of Materials
 
 | Part                                                                                                                         | Qty   | Build Cost | Order Qty | Order Cost* |
 |------------------------------------------------------------------------------------------------------------------------------|-------|------------|-----------|-------------|
-| [PCB](https://oshpark.com/shared_projects/sZcIGxXP)                                                                          | 1     | $4.94      | 3         | $14.80      |
+| [PCB](https://oshpark.com/shared_projects/1slCGU7M)                                                                          | 1     | $4.94      | 3         | $14.80      |
 | [10k 0805 Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262)            | 4     | $0.40      | 4         | $0.40       |
 | [4.7k 0805 Resistor](https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGCQ0805J4K7/8576740)       | 1     | $0.10      | 1         | $0.10       |
 | [0.1uF (100nF) 0805 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KACNNNC/3886757) | 2     | $0.20      | 2         | $0.20       |
@@ -60,6 +60,7 @@ Bill of Materials
 - Male pin headers typically come in strips of 40 - one strip of which is more than enough for the 9 pins required for this project
 - The 2 8-Pin Female pin headers noted above are typically included with a D1 Mini, but are **typically not** included with an ESP32-S2 Mini
 - In addition to the parts list above a complete build requires a set of [Common Components](Common%20Components.md) and the appropriate [Sensor Board](../BrewPi%20Sensor%20Boards/README.md)
+- The design files (schematic/board) show Q1 and Q2 as BSS123 because of the Eagle library symbol used. The BSS138 listed above is the intended part - it is a pin-compatible SOT-23 MOSFET with a lower gate threshold that is better suited to 3.3V logic.
 
 
 
@@ -74,15 +75,15 @@ surface mount components installed, you can skip to step 6 as you will only need
 2. Solder the 4.7k resistor (marked 472) in the location marked R1
 3. Solder the 2 0.1uF capacitors (marked 104) in the locations marked C1 and C3
 4. Solder the 2 1.0uF capacitors (marked 105) in the locations marked C2 and C4
-5. Solder the BSS138 MOSFETs in the locations marked Q1 and Q2
+5. Solder the BSS138 MOSFETs in the locations marked Q1 and Q2 (the design files show Q1/Q2 as BSS123 because of the Eagle library symbol used - BSS138 is the intended part)
 6. Solder the 2 8-pin female headers on the left and right side of the controller footprint, over the white silkscreened outline.
 7. Solder the 3-pin male pin header to the pins marked "ONEWIRE_VSEL"
 8. Solder the 2 4-pin male pin headers to the pins marked "RELAY" and "LCD"
-9. Solder the 2-pin male pin header to eh pins marked "PWR"
+9. Solder the 2-pin male pin header to the pins marked "PWR"
 10. Solder the 2-terminal screw clamp to the pins marked "GND In" and "+5V In"
 11. Snap the RJ-45 jack into place, and solder the 8 pins to finish the connection
 
-To complete your BrewPi-ESP build, you will also need a set of [Common Components](Common%20Components.md) and the appropriate [Sensor Board](../BrewPi%20Sensor%20Boards/README.md). Remember to retain the 
+To complete your BrewPi-ESP build, you will also need a set of [Common Components](Common%20Components.md) and the appropriate [Sensor Board](../BrewPi%20Sensor%20Boards/README.md). Remember to retain the jumper from your relay board, as it is used to select the OneWire voltage (see Build Notes below).
 
 
 Build Notes

@@ -23,6 +23,7 @@ Order Links
 | [DirtyPCBs](https://dirtypcbs.com/store/designer/details/Thorrak/6451/brewpi-esp8266-lcd-th-screws-v1-1) | +/-10         | $1.87       | $18.65*     | > 6 weeks       |
 
 - Dirty PCBs does not include shipping
+- This board is 46.9 x 57.6 mm, but the DirtyPCBs listing defaults to a 5x5cm board. When ordering from DirtyPCBs you will need to change the order to the larger board size, which costs more than the price listed above. In October 2022 a user reported a cost of $22.00 + shipping with a 1-8 week lead time. The DirtyPCBs price and lead time listed above may be out of date.
 
 | Top View          | Bottom View          |
 | ----------------- |:--------------------:|
@@ -42,18 +43,18 @@ Bill of Materials
 | [2-terminal Screw Clamp](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/691137710002/6644051)     | 1    | $0.39       | 1          | $0.39       |
 | [4-terminal Screw Clamp](https://www.digikey.com/en/products/detail/adam-tech/EBBA-04-C-SS-BU/9830523)              | 2    | $1.44       | 10         | $1.44       |
 | [SparkFun Logic Level Converter](https://www.digikey.com/en/products/detail/sparkfun-electronics/BOB-12009/5673795) | 1    | $3.50       | 1          | $3.50       |
-| [1uF Capacitor](https://www.digikey.com/en/products/detail/tdk-corporation/FG18X7R1E105KRT00/7326658)               | 2    | $0.76       | 2          | $0.76       |
-| [0.1uF Capacitor](https://www.digikey.com/en/products/detail/kemet/C315C104M5U5TA7303/3726116)                      | 2    | $0.46       | 2          | $0.46       |
+| [1uF Capacitor](https://www.digikey.com/en/products/detail/tdk/FG28X7R1E105KRT06/5803197)                           | 2    | $0.70       | 2          | $0.70       |
+| [0.1uF Capacitor](https://www.digikey.com/en/products/detail/tdk/FG28X7R1H104KNT06/5803202)                         | 2    | $0.54       | 2          | $0.54       |
 | [4.7k Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT4K70/1741428)            | 1    | $0.10       | 1          | $0.10       |
 | [8-Pin Female Pin Header](https://www.digikey.com/en/products/detail/adam-tech/RS1-08-G/9832056)                    | 2    | **          | **         | **          |
 
-* Total Build Cost (Individual): $14.36
-* Total Build Cost (Min Order): $28.29
+* Total Build Cost (Individual): $14.38
+* Total Build Cost (Min Order): $28.31
 * Order cost is the cost to order the linked item, in its minimum quantity, excluding shipping/tax/tariffs.
 
 - All parts except the PCB can be ordered from DigiKey via [this link](https://www.digikey.com/short/nrvvfvpd), or by uploading the [BoM CSV](D1%20-%20LCD%20TH%20Screws%20DigiKey%20BOM.csv) to their shopping cart page
 - The 2 8-Pin Female pin headers noted above are typically included with the D1 Mini, and thus are not included in the price
-- In addition to the parts list above a complete build requires a set of [Common Components](Common%20Components.md) (except for the RJ-45 cable) and the appropriate [Sensor Board](../BrewPi%20Sensor%20Boards/README.md)
+- In addition to the parts list above a complete build requires a set of [Common Components](Common%20Components.md) and the appropriate [Sensor Board](../BrewPi%20Sensor%20Boards/README.md)
 
 There are other vendors that sell "SparkFun"-style logic level converters -- If you order from one of them, please be sure that the pinout is the same (HV on one side, LV on the other side, with GND and HV/LV in the middle).
 

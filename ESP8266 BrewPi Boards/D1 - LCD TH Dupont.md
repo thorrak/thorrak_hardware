@@ -41,8 +41,8 @@ Bill of Materials
 | [RJ45 Modular Jack w/no shield](https://www.digikey.com/en/products/detail/stewart-connector/SS-90000-001/14548964)    | 1   | $0.74      | 1         | $0.74       |
 | [2-terminal Screw Clamp](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/691137710002/6644051)        | 1   | $0.39      | 1         | $0.39       |
 | [SparkFun Logic Level Converter](https://www.digikey.com/en/products/detail/sparkfun-electronics/BOB-12009/5673795)    | 1   | $3.50      | 1         | $3.50       |
-| [1uF Capacitor](https://www.digikey.com/en/products/detail/tdk-corporation/FG18X7R1E105KRT00/7326658)                  | 2   | $0.76      | 2         | $0.76       |
-| [0.1uF Capacitor](https://www.digikey.com/en/products/detail/kemet/C315C104M5U5TA7303/3726116)                         | 2   | $0.46      | 2         | $0.46       |
+| [1uF Capacitor](https://www.digikey.com/en/products/detail/tdk/FG28X7R1E105KRT06/5803197)                              | 2   | $0.70      | 2         | $0.70       |
+| [0.1uF Capacitor](https://www.digikey.com/en/products/detail/tdk/FG28X7R1H104KNT06/5803202)                            | 2   | $0.54      | 2         | $0.54       |
 | [4.7k Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT4K70/1741428)               | 1   | $0.10      | 1         | $0.10       |
 | [4-Pin Male Pin Header](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PRPC040SAAN-RC/2775214) | 2   | $0.22*     | 40*       | $0.66*      |
 | [3-Pin Male Pin Header](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PRPC040SAAN-RC/2775214) | 1   | --         | --        | *           |
@@ -50,12 +50,13 @@ Bill of Materials
 | [8-Pin Female Pin Header](https://www.digikey.com/en/products/detail/adam-tech/RS1-08-G/9832056)                       | 2   | **         | **        | **          |
 | [2.54mm Jumper](https://www.digikey.com/en/products/detail/sullins-connector-solutions/STC02SYAN/76372)                | 1   | $0.10*     | 1         | $0.10*      |
 
-* Total Build Cost (Individual): $12.25
-* Total Build Cost (Min Order): $24.66
+* Total Build Cost (Individual): $12.27
+* Total Build Cost (Min Order): $24.68
 * Order cost is the cost to order the linked item, in its minimum quantity, excluding shipping/tax/tariffs.
 
 - All parts except the PCB can be ordered from DigiKey via [this link](https://www.digikey.com/short/3413mw09), or by uploading the [BoM CSV](D1%20-%20LCD%20TH%20Dupont%20DigiKey%20BOM.csv) to their shopping cart page
 - Male pin headers typically come in strips of 40 - one strip of which is more than enough for the 13 pins required for this project
+- The SparkFun Logic Level Converter (BOB-12009) ships without headers, and needs 12 male header pins (two 6-pin rows) to attach it to this board. These are not included in the 13 pins above, but can be cut from the same 40-pin strip (25 pins total).
 - The 2 8-Pin Female pin headers noted above are typically included with the D1 Mini, and thus are not included in the price
 - The 2.54mm jumper is optional, as you can use the one that comes pre-attached to your relay board. Ordering a spare is cheap insurance, however.
 - In addition to the parts list above a complete build requires a set of [Common Components](Common%20Components.md) and the appropriate [Sensor Board](../BrewPi%20Sensor%20Boards/README.md)
