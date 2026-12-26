@@ -9,7 +9,7 @@ The lid you print for this case should be chosen based on the display you plan t
 
 This case base was designed in OpenSCAD and has been rendered to an STL file for printing. The OpenSCAD source is available as well.
 
-- [STL File (Filleted Edges)](Case%20Base%20-%20US%20Outlet%20v2.0.stl)
+- [STL File (Filleted Edges)](Case%20Base%20-%20US%20Outlet%20v2.0%20-%20Logo%20and%20Filleted.stl)
 - [STL File](Case%20Base%20-%20US%20Outlet%20v2.0.stl)
 - [OpenSCAD Source](Case%20Base%20-%20US%20Outlet%20v2.0.scad)
 

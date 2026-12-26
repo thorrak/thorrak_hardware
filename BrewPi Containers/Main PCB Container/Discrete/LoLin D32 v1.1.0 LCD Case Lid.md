@@ -27,7 +27,7 @@ In order to assemble this case, you will need the following in addition to the f
 | #4-24 Sheet Metal Screws                                                                                           | 2          |
 
 - Although the link above reads "v1.0.0", LoLin has been shipping the v1.1.0 screen since at least 2020. The difference in the screens is that the v1.1.0 screen is rotated 180 degrees from the v1.0.0 screen. The v1.1.0 screen is the one you want for this case lid.
-- The LoLin TFT-2.4 display replaces the LCD2004 screen in the ["Common Components"](../../ESP8266%20BrewPi%20Boards/Common%20Components.md) list
+- The LoLin TFT-2.4 display replaces the LCD2004 screen in the ["Common Components"](../../../ESP8266%20BrewPi%20Boards/Common%20Components.md) list
 - The LoLin TFT cable should be used to connect the LoLin TFT-2.4 display to a LoLin D32 Pro Controller. The cable is not required for this case lid, but is the easiest way to connect the LCD to a compatible controller.
 - The #4-24 sheet metal screws are used to attach the lid to the case base
 

@@ -61,7 +61,7 @@ Below are some example sources for these sensors (Note that none of these source
 | [AliExpress](https://www.aliexpress.com/item/32827810300.html) | 1M          | 10   | $0.99       | $9.87      |
 | [AliExpress](https://www.aliexpress.com/item/32827810300.html) | 2M          | 10   | $1.46       | $14.57     |
 | [AliExpress](https://www.aliexpress.com/item/32827810300.html) | 3M          | 10   | $1.87       | $18.71     |
-| [Mouser]([https://www.mouser.com/ProductDetail/Maxim-Integrated/DS18B20%2b?qs=7H2Jq%252ByxpJKegCKabDbglA%3D%3D](https://www.mouser.com/ProductDetail/Maxim-Integrated/DS18B20%2b?qs=7H2Jq%2ByxpJKegCKabDbglA%3D%3D)) | Bare Sensor | 1    | $3.85       | $3.85      |
+| [Mouser](https://www.mouser.com/ProductDetail/Maxim-Integrated/DS18B20%2b?qs=7H2Jq%252ByxpJKegCKabDbglA%3D%3D) | Bare Sensor | 1    | $3.85       | $3.85      |
 | [AliExpress](https://www.aliexpress.com/item/32827810300.html) | Bare Sensor | 10   | $0.37       | $3.74      |
 
 **Note** - When selecting a temperature sensor, be certain not to get any that run in "parasitic" or "two-wire" mode. These will not work with any of the BrewPi projects.

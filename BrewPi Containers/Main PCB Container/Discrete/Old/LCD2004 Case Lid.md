@@ -1,7 +1,7 @@
 # LCD2004 Case Lid
 
 This case lid design incorporates an LCD2004 display which can be used with the BrewPi-ESP project. This lid is designed
-for use with one of the [Main PCB Containers](README.md) available for the BrewPi-ESP project.
+for use with one of the [Main PCB Containers](../README.md) available for the BrewPi-ESP project.
 
 
 
@@ -25,7 +25,7 @@ In order to assemble this case, you will need the following in addition to the f
 | [LCD2004 I2C LCD Display](https://www.aliexpress.com/item/32831845529.html)* | 1          |
 | #4-24 Sheet Metal Screws                                     | 2          |
 
-- The LCD2004 display is the same as the one in the ["Common Components"](../../ESP8266%20BrewPi%20Boards/Common%20Components.md) list
+- The LCD2004 display is the same as the one in the ["Common Components"](../../../../ESP8266%20BrewPi%20Boards/Common%20Components.md) list
 - The #4-24 sheet metal screws are used to attach the lid to the case base
 
 

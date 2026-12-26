@@ -2,7 +2,12 @@
 
 Most of the "main" PCB designs intend for the temperature sensors to be connected via a "sensor breakout" PCB. This PCB can then be placed close to the fermenter, allowing for shorter temperature sensor cables. The box for this sensor PCB itself incorporates a zip tie which helps to reduce the strain on the temperature sensor cables themselves. While optional, this box is highly recommended. 
 
-There is currently only one sensor box design. The box comes in two parts - a base and a lid.
+There are two versions of the sensor box, which differ in how the lid and PCB are secured. Both come in two parts - a base and a lid.
+
+- [Heat Set Inserts](Sensor%20Box%20-%20Heat%20Set.md) - Uses screws and heat set inserts. This is the version I sell on Tindie.
+- [Nuts](Sensor%20Box%20-%20Nuts.md) - Uses screws and nuts, so no soldering iron or heat set tool is needed.
+
+The files, bill of materials, and assembly instructions below are for the **nuts** version. For the heat set version, see [its page](Sensor%20Box%20-%20Heat%20Set.md).
 
 
 
@@ -12,19 +17,19 @@ This case base was designed in OpenSCAD and has been rendered to an STL file for
 
 #### Base Files
 
-- [STL File](Sensor%20Box.stl)
-- [OpenSCAD Source](Sensor%20Box.scad)
+- [STL File](Sensor%20Box%20-%20Nuts.stl)
+- [OpenSCAD Source](Sensor%20Box%20-%20Nuts.scad)
 
 #### Lid Files
 
-- [STL File](Sensor%20Box%20Lid.stl)
-- [OpenSCAD Source](Sensor%20Box%20Lid.scad)
+- [STL File](Sensor%20Box%20Lid%20-%20Nuts.stl)
+- [OpenSCAD Source](Sensor%20Box%20Lid%20-%20Nuts.scad)
 
 
 
 ## Order from Tindie
 
-If you are interested in ordering a printed case, I make them [available through Tindie](https://www.tindie.com/products/thorrak/brewpi-esp-sensor-breakout-case/). These cases include the screws/nuts required as noted below.
+If you are interested in ordering a printed case, I make the heat set version [available through Tindie](https://www.tindie.com/products/thorrak/brewpi-esp-sensor-breakout-case/). Cases purchased through Tindie include the required screws and inserts.
 
 
 
