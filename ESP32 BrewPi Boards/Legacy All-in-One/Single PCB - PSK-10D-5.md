@@ -10,11 +10,14 @@ TFT.
 This board does not have terminals for directly connecting temperature sensors - it is intended to have an RJ-45 jack
 soldered on, and then be connected to a separate RJ-45 sensor board via an ethernet cable.
 
-**NOTE - This design is no longer maintained.** The CUI PSK-10D-5 power supply it uses has been discontinued by the
-manufacturer. All future updates will be made to the [IRM-10-5](Single%20PCB%20-%20IRM-10-5.md) design instead, which
-uses the widely-available Mean Well IRM-10-5 power supply and is the version included with orders from
-[Tindie](https://www.tindie.com/products/36856/). This design is kept in the repo for reference and for anyone who
-already has a PSK-10D-5 on hand.
+**NOTE - This is a legacy design (v0.1, Eagle), and is no longer maintained.** The CUI PSK-10D-5 power supply it uses has
+been discontinued by the manufacturer. For new builds, use the KiCad version of this board, which is maintained in
+[its own repo](https://github.com/thorrak/brewpi-aio-esp32-pcb) and uses the widely-available Mean Well IRM-10-5 power supply. This
+design is kept for reference, and for anyone who already has one of these boards.
+
+**Relay polarity** - The relays on this board are **active-low**: a relay turns ON when its GPIO pin is LOW. The current
+KiCad version (v0.5) is active-high. If you replace this board with the newer one, you must change the heat and cool pins'
+"inverted" setting to match, or your heater or cooler will run when it is supposed to be off.
 
 ## Order Links
 
@@ -24,8 +27,8 @@ already has a PSK-10D-5 on hand.
 |-----------------------------------------------------------------------------------------------------------------------------------|--------------|------------|------------|----------------|
 | [OshPark](https://oshpark.com/shared_projects/oSOuiQbp)                                                                           | 3            | $19.05     | $57.15     | < 3 weeks      |
 
-- This version is no longer sold on Tindie - see the [IRM-10-5](Single%20PCB%20-%20IRM-10-5.md) version instead
-- This design **does not** integrate temperature sensors, and is intended for use with a separate [sensor PCB](../BrewPi%20Sensor%20Boards/README.md)
+- This version is no longer sold on Tindie - see the [new repo](https://github.com/thorrak/brewpi-aio-esp32-pcb) for current ordering options
+- This design **does not** integrate temperature sensors, and is intended for use with a separate [sensor PCB](../../BrewPi%20Sensor%20Boards/README.md)
 
 
 
@@ -77,7 +80,7 @@ already has a PSK-10D-5 on hand.
 * Order cost is the cost to order the linked item, in its minimum quantity, excluding shipping/tax/tariffs.
 
 - Male pin headers typically come in strips of 40 - one strip of which is more than enough for the 3 pins required for this project
-- In addition to the parts list above a complete build requires a subset of the [Common Components](../ESP8266%20BrewPi%20Boards/Common%20Components.md) (see below) and the appropriate [Sensor Board](../BrewPi%20Sensor%20Boards/README.md)
+- In addition to the parts list above a complete build requires a subset of the [Common Components](../../ESP8266%20BrewPi%20Boards/Common%20Components.md) (see below) and the appropriate [Sensor Board](../../BrewPi%20Sensor%20Boards/README.md)
 
 
 ## Common Components (Electronics)
@@ -101,7 +104,7 @@ These components are required for a complete build:
 Build Notes
 -----------
 
-This board is intended to be used with an additional ["sensor breakout PCB"](../BrewPi%20Sensor%20Boards/README.md) to
+This board is intended to be used with an additional ["sensor breakout PCB"](../../BrewPi%20Sensor%20Boards/README.md) to
 which the DS18b20 temperature sensors will need to be connected.
 
 This board allows for selectable voltage to the DS18b20 temperature sensors via the "OW_VSEL" header. In order for
@@ -122,4 +125,4 @@ v0.1 - 2024-12-19
 
 - Initial board design
 
-No further updates are planned - see the [IRM-10-5](Single%20PCB%20-%20IRM-10-5.md) design.
+No further updates are planned - see the [new repo](https://github.com/thorrak/brewpi-aio-esp32-pcb).

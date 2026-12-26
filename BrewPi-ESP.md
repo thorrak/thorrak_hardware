@@ -10,6 +10,7 @@ typically require some type of container to house everything.
 | Component Group                                                                     | Description                                                                          |
 |-------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
 | [ESP8266/ESP32-S2 "Main" Controller PCB & BOM](ESP8266%20BrewPi%20Boards/README.md) | The main PCB that connects the ESP8266 or ESP32-S2 to the other components           |
+| [ESP32 "Main" Controller PCBs](ESP32%20BrewPi%20Boards/README.md)                   | The main PCBs for the ESP32, including the "All-in-One" board                        |
 | [ESP8266 Common Components](ESP8266%20BrewPi%20Boards/Common%20Components.md)       | Components that are common across all builds of this project for ESP8266             |
 | ["Sensor Board" PCB & BOM](BrewPi%20Sensor%20Boards/README.md)                      | A PCB that connects to the temperature sensors (Works with all controllers)          |
 | [Main Container](BrewPi%20Containers/Main%20PCB%20Container/README.md)              | 3D-printable containers for the "main" controller PCB, relay, PSU, and AC connectors |

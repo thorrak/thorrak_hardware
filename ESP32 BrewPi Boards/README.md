@@ -7,144 +7,57 @@
 
 Although the "heart" of a BrewPi controller is the microprocessor running the BrewPi-compatible firmware, without other
 connected components that microcontroller cannot sense temperature, control power, or do any of the other things that
-make a temperature controller useful. For the ESP32 version of this project, I have designed a single, "one size fits 
-most" PCB that should work for virtually all builds -- as well as a handful of true "all-in-one" PCBs which integrate
-the 5V 2A AC-to-DC power supply and 2-channel relay board that are typically required to be purchased/integrated
-separately. 
+make a temperature controller useful. There are two current board designs for the ESP32, both built around the LOLIN D32
+Pro:
+
+| Board Design | Relays & Power Supply | Order Links |
+|--------------|-----------------------|-------------|
+| ["All-in-One"](https://github.com/thorrak/brewpi-aio-esp32-pcb) (separate repo) | Built into the board | [Tindie](https://www.tindie.com/products/36856/) |
+| ["One Size Fits Most"](D32%20Pro%20-%20TFT%20OneSize.md) | Separate modules, purchased and wired separately | [Tindie](https://www.tindie.com/products/27251/) / [OSHPark](https://oshpark.com/shared_projects/iRLM23Fa) |
 
 
-| Board Design                                                                 | Tindie Order Link                                                                 | OSHPark Order Link                                    |
-|------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-------------------------------------------------------|
-| ["One Size Fits Most" D32 / D32 Pro](D32%20Pro%20-%20TFT%20OneSize.md)       | [Order](https://www.tindie.com/products/27251/)                                   | [Order](https://oshpark.com/shared_projects/iRLM23Fa) |
-| ["All-in-One" D32 Pro PCB /w PSK-10D-5 PSU](Single%20PCB%20-%20PSK-10D-5.md) | No longer maintained                                                              | [Order](https://oshpark.com/shared_projects/oSOuiQbp) |
-| ["All-in-One" D32 Pro PCB /w IRM-10-5 PSU](Single%20PCB%20-%20IRM-10-5.md)   | [Order](https://www.tindie.com/products/36856/)                                   | [Order](https://oshpark.com/shared_projects/B6Dk3a2B) |                                             |
+## Choosing a Board
 
+**Choose the ["All-in-One"](https://github.com/thorrak/brewpi-aio-esp32-pcb) if** you want the simplest build. It
+combines the main PCB, 2-channel relay board, and 5V power supply, which makes for easier assembly, much less wiring, and
+a more compact result. The tradeoffs are a larger PCB, and that a failed relay or power supply means repairing or
+replacing the whole board. It is not suitable for higher-amperage loads.
 
+**Choose the ["One Size Fits Most"](D32%20Pro%20-%20TFT%20OneSize.md) if** you want to use separate, easily-replaced
+modules, or an LCD2004 (IIC) screen. It supports:
 
-## "All-in-One" PCB Notes
-
-The "All-in-One" PCBs are designed to eliminate much of the wiring, and many of the "common components" by combining the 
-"main" PCB, 2-channel relay board, and DC power supply into a single, combined PCB. Due to supply constraints, there are
-multiple designs, differing only by the power supply module they integrate. The PSK-10D-5 PSU has been discontinued,
-and the [PSK-10D-5](Single%20PCB%20-%20PSK-10D-5.md) design is no longer maintained. New builds should use the
-[IRM-10-5](Single%20PCB%20-%20IRM-10-5.md) version, which uses the widely-available Mean Well IRM-10-5 power supply and
-will receive all future updates.
-
-### Advantages to the "All-in-One" PCBs
-
-- **Streamlined Assembly:** With fewer individual components, the build process is faster and less error-prone
-- **Compact and Tidy Setup:** The all-in-one design results in a cleaner, more organized build
-- **Reduced Wiring:** Single PCB design eliminates dupont cables and additional AC wiring
-
-
-### Disadvantages to the "All-in-One" PCBs
-
-- **Larger PCB Size:** The integrated design results in a larger PCB, which may increase fabrication costs at some manufacturers
-- **Reduced Modularity:** If a component like the power supply or a relay fails, the entire board may need to be replaced or repaired
-- **Power (Current) Limitations:** This board is not suitable for higher-amperage loads, which may limit its application in some setups
-
-
-### Other Required Components
-
-Like the "One Size Fits Most" PCB,  there are a handful of additional componets required for a complete, working build. 
-This list is much smaller relative to other PCB types:
-
-| Component                                                                | Qty |
-|--------------------------------------------------------------------------|-----|
-| [LOLIN D32 Pro](https://www.aliexpress.us/item/2251832696801305.html)    | 1   |
-| [Ethernet cable](https://www.aliexpress.com/item/32694241950.html)       | 1   |
-| [LOLIN TFT](https://www.aliexpress.us/item/2251832733414978.html)*       | 1   |
-| [LOLIN TFT Cable](https://www.aliexpress.us/item/2251832662518722.html)* | 1   |
-
-- There are many knock-off LOLIN boards sold by various sellers across the internet. Some of these may work, but purchasing directly from LOLIN is recommended.
-- The ethernet cable is a standard, straight-through ethernet cable -- the same type as included with most home routers/networking equipment. If you have one already available, use it rather than ordering one.
-- The LOLIN TFT & TFT Cable are only required if using the Lolin TFT display type. If using a separate, third-party TFT -- or not using a display at all -- these can be omitted
-
-In addition to the above, this PCB is intended to be used in conjunction with a separate "Sensor Breakout Board" which
-is then connected to this PCB via the RJ-45 (ethernet) cable listed above. To complete a full controller, you will need
-the components listed on the [Sensor Board](../BrewPi%20Sensor%20Boards/README.md) pages as well.
-
-
-
-## "One Size Fits Most" PCB Notes
-
-
-This board supports the following features:
-- Supports both [LoLin D32](https://www.wemos.cc/en/latest/d32/d32.html) and [LoLin D32 Pro](https://www.wemos.cc/en/latest/d32/d32_pro.html) controllers
-- Supports both IIC and TFT screens
-- Supports both the specific [LoLin D32 Pro screen](https://www.aliexpress.com/item/2251832733414978.html), as well as generic TFT screens
+- Both [LOLIN D32](https://www.wemos.cc/en/latest/d32/d32.html) and [LOLIN D32 Pro](https://www.wemos.cc/en/latest/d32/d32_pro.html) controllers
+- IIC and TFT screens, including both the [LOLIN TFT](https://www.aliexpress.com/item/2251832733414978.html) and generic TFTs
 - Selectable OneWire voltage
-- Optional TH-only configuration for easy assembly
+- Through-hole-only assembly, if you would rather not solder SMD parts (TFT screens only)
 
 
-### About Parts Links, Order Links, & Vendors
+## What Else You Will Need
 
-The BOM links provided are intended to serve as examples of the parts needed and are not the only place to source the 
-parts listed.  Generally speaking, AliExpress is less expensive for parts.  The trade-off is that sometimes you are 
-buying 100 at a time, and in most cases you are waiting for shipping.  DigiKey, Mouser, or other project part suppliers 
-will probably have these parts as well and can generally ship much faster (albeit at much higher cost).
+Each board's page has its full parts list. Every build also needs:
 
-For convenience, order links are provided on each of the PCB's pages. Bare PCBs can be ordered from OshPark using the
-link provided, or from your PCB-vendor-of-choice by uploading the Eagle design files (or converting them to gerbers
-and uploading those). I also sometimes have PCBs available for sale on Tindie - including in some cases, either fully-
-or partially-assembled boards. When you purchase through Tindie you are receiving a board or parts directly from me. 
-
-#### TH Parts required to assemble the PCB
-
-| Part                                                                                                                                       | Qty |
-|--------------------------------------------------------------------------------------------------------------------------------------------|-----|
-| [PCB](https://www.tindie.com/products/27251/)                                                                                              | 1   |
-| [RJ45 Modular Jack w/no shield](https://www.digikey.com/en/products/detail/stewart-connector/SS-90000-001/14548964)                        | 1   |
-| [2-terminal Screw Clamp](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/691137710002/6644051)                            | 1   |
-| [4-Pin Male Pin Header](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PRPC040SAAN-RC/2775214)                     | 2   |
-| [3-Pin Male Pin Header](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PRPC040SAAN-RC/2775214)                     | 1   |
-| [2-Pin Male Pin Header](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PRPC040SAAN-RC/2775214)                     | 1   |
-| [16-Pin Female Pin Header](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPTC161LFBN-RC/810154)                   | 2   |
-| [10-Pin (2x5) Box Header](https://www.digikey.com/en/products/detail/amphenol-cs-commercial-products/G821EU210AGM00Y/13683147) (Optional*) | 1   |
-| [2.54mm Jumper](https://www.digikey.com/en/products/detail/sullins-connector-solutions/STC02SYAN/76372)**                                  | 1   |
-
-*- The 10-pin box header is optional, but enables the use of a non-Lolin TFT screen attached to an LCD breakout PCB. If using an IIC screen or the [LoLin D32 Pro screen](https://www.aliexpress.com/item/2251832733414978.html) + [cable](https://www.aliexpress.com/item/2251832662518722.html), this can be left off.
-**- The 2.54mm jumper is probably included on the 2-channel relay board you will purchase as part of the "common component" set below
+- A [sensor board](../BrewPi%20Sensor%20Boards/README.md), which connects to the controller with an ethernet cable
+- An enclosure, such as one of my [3D-printable cases](../BrewPi%20Containers/Main%20PCB%20Container/README.md)
 
 
-### SMD Components required to assemble the PCB
+## Legacy All-in-One Boards
 
-Note - You will not need the following if you purchased the partially-assembled PCB from my [Tindie store](https://www.tindie.com/products/27251/). 
+The original Eagle versions of the "All-in-One" board are no longer updated. They are kept for anyone who already has one:
 
-This board supports assembly with both SMD and TH components -- you can choose between the SMD components linked below 
-and the TH components in the second table. You will not need both. The SMD components will enable the LCD2004 screen 
-option - this screen will not work if you use the TH component set. 
+- [IRM-10-5 version (v0.2)](Legacy%20All-in-One/Single%20PCB%20-%20IRM-10-5.md) - [OSHPark](https://oshpark.com/shared_projects/B6Dk3a2B)
+- [PSK-10D-5 version (v0.1)](Legacy%20All-in-One/Single%20PCB%20-%20PSK-10D-5.md) - [OSHPark](https://oshpark.com/shared_projects/oSOuiQbp)
 
-| SMD Parts                                                                                                                     | Qty |
-|-------------------------------------------------------------------------------------------------------------------------------|-----|
-| [10k 1206 Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNCP1206FTD10K0/2240370)             | 4   |
-| [4.7k 1206 Resistor](https://www.digikey.com/en/products/detail/bourns-inc/CR1206-FX-4701ELF/2563072)                         | 1   |
-| [0.1uF (100nF) 1206 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL31B104KBCNNNC/3886675)  | 2   |
-| [1.0uF 1206 Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL31B105KAHNNNE/3886755)          | 2   |
-| [BSS123 MOSFET](https://www.digikey.com/en/products/detail/onsemi/BSS123LT1G/918375)                                          | 2   |
+**Note** - The relays on these older boards are active-low, while the current version is active-high. If you are replacing
+an older board, see the warning in the [new repo](https://github.com/thorrak/brewpi-aio-esp32-pcb#before-you-start) before connecting
+anything to it.
 
 
-This is the optional, alternative TH part set. You **DO NOT** need these parts if you ordered either the SMD parts above, or the partially-assembled PCB:
+## About Parts Links, Order Links, & Vendors
 
-| Alternative TH Part                                                                                      | Qty |
-|----------------------------------------------------------------------------------------------------------|-----|
-| [4.7k Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT4K70/1741428) | 1   |
-| [0.1uF (100nF) Capacitor](https://www.digikey.com/en/products/detail/kemet/C315C104M5U5TA/817927)        | 2   |
-| [1.0uF Capacitor](https://www.digikey.com/en/products/detail/kemet/C320C105K5N5TA7301/12701373)          | 2   |
+The parts links provided are examples of the parts needed, and are not the only place to source them. Generally speaking,
+AliExpress is less expensive, but you may have to buy in larger quantities and wait longer for shipping. DigiKey, Mouser,
+and other suppliers generally ship much faster, at a higher cost.
 
-
-### Other Required Components
-
-Below are the other "required" components for almost every build: 
-
-| Component                                                                            | Qty |
-|--------------------------------------------------------------------------------------|-----|
-| [LOLIN D32 Pro](https://www.aliexpress.com/item/2251832696801305.html)               | 1   |
-| [2-Channel 5V Relay Board](https://www.aliexpress.com/item/32997387727.html)         | 1   |
-| [Ethernet cable](https://www.aliexpress.com/item/32694241950.html)                   | 1   |
-| [5V 2A Power Supply Module](https://www.aliexpress.com/item/32900418425.html)        | 1   |
-| [Dupont Cables (Female-to-Female)](https://www.aliexpress.com/item/33039596089.html) | 13* |
-
-In addition to the above, this PCB is intended to be used in conjunction with a separate "Sensor Breakout Board" which 
-is then connected to this PCB via the RJ-45 (ethernet) cable listed above. To complete a full controller, you will need
-the components listed on the [Sensor Board](../BrewPi%20Sensor%20Boards/README.md) pages as well.
+Bare PCBs can be ordered from OSHPark where a link is provided, or from your PCB vendor of choice using the design files. I
+also sometimes have PCBs available on Tindie, including some partially- or fully-assembled boards. When you purchase
+through Tindie, you are receiving a board or parts directly from me.

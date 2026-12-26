@@ -61,12 +61,36 @@ Bill of Materials
 * Order cost is the cost to order the linked item, in its minimum quantity, excluding shipping/tax/tariffs.
 
 - The SMD parts above use 1206 pads. The board also has through-hole alternates wired in parallel (R2 for R1, and
-  C3/C4/C7/C8 for C1/C2/C5/C6) - populate either the SMD or the through-hole part in each position, not both. See the
-  [ESP32 board README](README.md) for the through-hole part list.
+  C3/C4/C7/C8 for C1/C2/C5/C6) - populate either the SMD or the through-hole part in each position, not both. See
+  [Through-Hole Alternative Parts](#through-hole-alternative-parts) below.
 - Male pin headers typically come in strips of 40 - one strip of which is more than enough for the 13 pins required for this project
 - The 2.54mm Jumper generally comes attached to the 5v 2-channel relay board included in the list of Common Components
 - In addition to the parts list above a complete build requires a set of [Common Components](../ESP8266%20BrewPi%20Boards/Common%20Components.md) and the appropriate [Sensor Board](../BrewPi%20Sensor%20Boards/README.md)
+- The 10-pin box header is only needed for a non-LOLIN TFT screen. If using an IIC screen, or the LOLIN TFT and its cable, it can be left off.
 
+
+### Through-Hole Alternative Parts
+
+Use these optional parts instead of all of the 1206 and MOSFET parts in the table above. You **do not** need them if you are
+using the SMD parts, or if you purchased the partially-assembled PCB. This set leaves out the 10k resistors and MOSFETs, so
+the LCD2004 (IIC) screen will **not** work with it.
+
+| Alternative TH Part                                                                                      | Qty |
+|----------------------------------------------------------------------------------------------------------|-----|
+| [4.7k Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT4K70/1741428) | 1   |
+| [0.1uF (100nF) Capacitor](https://www.digikey.com/en/products/detail/kemet/C315C104M5U5TA/817927)        | 2   |
+| [1.0uF Capacitor](https://www.digikey.com/en/products/detail/kemet/C320C105K5N5TA7301/12701373)          | 2   |
+
+
+### Other Required Components
+
+| Component | Qty |
+|-----------|-----|
+| [LOLIN D32 Pro](https://www.aliexpress.com/item/2251832696801305.html) | 1 |
+
+The relay board, power supply, ethernet cable, and dupont cables are covered by the
+[Common Components](../ESP8266%20BrewPi%20Boards/Common%20Components.md) list. The D1 Mini and S2 Mini on that list are not
+used with this board.
 
 
 Build Notes
